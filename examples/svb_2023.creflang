@@ -1,0 +1,4 @@
+# Silicon Valley Bank collapse, March 2023 — illustrative cascade
+# Read: rate-shock triggers bank illiquidity (fast, empirical), transmits to
+# depositor panic, amplifies into regional banking contagion.
+[T]MPR ->(f)[F] LIQ =>(f)[F] BAN x(f)[F] FIN

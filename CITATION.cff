@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use CREF-Lang, please cite it as below."
+title: "CREF-Lang: A Domain-Specific Language for Cross-Domain Cascade-Risk Notation"
+version: 1.0.0
+date-released: 2026-05-31
+license: MIT
+repository-code: "https://github.com/trondundheim/creflang"
+authors:
+  - family-names: Undheim
+    given-names: Trond Arne
+    orcid: "https://orcid.org/0000-0001-8454-3915"
+    affiliation: "Center for International Security and Cooperation (CISAC), Stanford University"

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creflang"
+version = "1.0.0"
+description = "A domain-specific language and compiler for cross-domain cascade-risk notation (CREF-Lang)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Trond Arne Undheim" }]
+keywords = ["risk", "cascade", "systemic-risk", "domain-specific-language", "compiler", "graph"]
+dependencies = ["networkx>=3.0"]
+
+[project.urls]
+Homepage = "https://github.com/trondundheim/creflang"
+Repository = "https://github.com/trondundheim/creflang"
+
+[tool.setuptools.packages.find]
+where = ["src"]

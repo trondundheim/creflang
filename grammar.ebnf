@@ -1,0 +1,19 @@
+(* CREF-Lang Grammar v1.0 — EBNF *)
+(* Synced to CEB v8.5.12. Lexical rule: bare factor codes vs. M.-prefixed   *)
+(* modalities are namespace-disjoint. A leading "M." marks a modality token; *)
+(* an unprefixed uppercase code resolves to a factor (e.g. DIS = Social      *)
+(* Discrimination, distinct from modality M.DIS = Displacement).             *)
+
+expression      = pathway , { ";" , pathway } ;
+pathway         = node , { coupling , node } ;
+node            = [ function ] , factor_code , [ velocity ] , [ epistemic ] ;
+factor_code     = uppercase , uppercase , [ uppercase ] , [ uppercase ] ;  (* 2-4 chars, must be in CREF_FACTOR_CODES *)
+coupling        = "->" | "=>" | "~>" ;        (* directed | strong | weak  *)
+velocity        = "(f)" | "(s)" | "(t)" ;     (* fast | slow | temporal    *)
+function        = "[T]" | "x" | "-|" | "|-" | "[+]" ;  (* trigger amplifier dampener absorber compounder *)
+epistemic       = "[" , ( "F" | "E" | "M" ) , "]" ;   (* link epistemic basis: empirical | established | modelled *)
+feedback        = "<o>" ;                     (* feedback loop marker      *)
+junction        = "{" , factor_code , { ( "," | "&" | "|" ) , factor_code } , "}" ;
+modality        = "M." , modality_id ;
+modality_id     = "BRK"|"DEG"|"FRG"|"OVR"|"ESC"|"SPR"|"DIS"|"CMP" ;
+uppercase       = "A".."Z" ;
